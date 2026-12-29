@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f5f7f0">
+    <meta name="description" content="Bring home healthy indoor plants from Greenden. Find your next leafy companion.">
+    <title>Greenden | Find your happy place</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <nav class="navbar container" aria-label="Main navigation">
+            <a class="brand" href="#home" aria-label="Greenden home"><span class="brand-mark" aria-hidden="true">✳</span> greenden</a>
+            <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open navigation">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#collection">Shop plants</a></li>
+                <li><a href="#about">Our story</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button class="cart-button" id="cart-button" type="button" aria-label="Shopping cart, 0 items">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.2 11.1a2 2 0 0 0 2 1.6h8.4a2 2 0 0 0 1.9-1.4L21 8H6M10 21a1 1 0 1 0 0-2 1 1 0 0 0 0 2Zm8 0a1 1 0 1 0 0-2 1 1 0 0 0 0 2Z"/></svg>
+                <span>Cart</span><span class="cart-count" id="cart-count">0</span>
+            </button>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-inner container">
+                <div class="hero-copy">
+                    <p class="eyebrow"><span></span> A little more green, every day</p>
+                    <h1>Find your<br>happy <em>place.</em></h1>
+                    <p class="hero-description">Thoughtfully grown plants to make your home feel a little more like you.</p>
+                    <div class="hero-actions">
+                        <a class="button button-dark" href="#collection">Shop the collection <span aria-hidden="true">↗</span></a>
+                        <a class="text-link" href="#about">Get to know us <span aria-hidden="true">→</span></a>
+                    </div>
+                    <div class="hero-note"><span class="avatar-stack" aria-hidden="true"><i>☺</i><i>☺</i><i>☺</i></span><span>Loved by <strong>2,000+</strong> plant people</span></div>
+                </div>
+                <div class="hero-art" role="img" aria-label="A lush green plant in a terracotta pot">
+                    <div class="hero-image"></div>
+                    <div class="hero-caption"><span>01 / 04</span><span>Bring the outside in</span></div>
+                    <div class="floating-tag"><span aria-hidden="true">✿</span><span>Good things<br>grow here</span></div>
+                </div>
+            </div>
+            <div class="hero-bottom container"><span>GOOD PLANTS, GOOD DAYS</span><span class="hero-scroll">SCROLL TO EXPLORE <span aria-hidden="true">↓</span></span></div>
+        </section>
+
+        <section class="collection section-pad" id="collection">
+            <div class="container">
+                <div class="section-heading">
+                    <div><p class="eyebrow">A few leafy favourites</p><h2>Meet your new <em>roommate.</em></h2></div>
+                    <a class="text-link desktop-link" href="#collection">Shop all plants <span aria-hidden="true">→</span></a>
+                </div>
+                <div class="collection-tools">
+                    <p>Easy to love, even easier to grow.</p>
+                    <label class="search-box">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg>
+                        <input id="search" type="search" placeholder="Find your plant..." aria-label="Search plants">
+                    </label>
+                </div>
+                <div class="plant-grid" id="plant-container">
+                    <article class="plant-card" data-name="monstera deliciosa">
+                        <div class="plant-photo photo-one"><span class="plant-label">BESTSELLER</span><img src="https://images.unsplash.com/photo-1614594975525-e45190c55d0b?auto=format&amp;fit=crop&amp;w=700&amp;q=85" alt="Monstera deliciosa with broad green leaves" loading="lazy"></div>
+                        <div class="plant-info"><div><h3>Monstera Deliciosa</h3><p>The easy-going one</p></div><strong>₹799</strong></div>
+                        <button class="add-button" type="button" data-plant="Monstera Deliciosa">Add to bag <span aria-hidden="true">+</span></button>
+                    </article>
+                    <article class="plant-card" data-name="snake plant sansevieria">
+                        <div class="plant-photo photo-two"><img src="https://images.unsplash.com/photo-1593482892290-f54927ae1bb6?auto=format&amp;fit=crop&amp;w=700&amp;q=85" alt="Upright snake plant in a ceramic pot" loading="lazy"></div>
+                        <div class="plant-info"><div><h3>Snake Plant</h3><p>Thrives on neglect</p></div><strong>₹599</strong></div>
+                        <button class="add-button" type="button" data-plant="Snake Plant">Add to bag <span aria-hidden="true">+</span></button>
+                    </article>
+                    <article class="plant-card" data-name="peace lily spathiphyllum">
+                        <div class="plant-photo photo-three"><span class="plant-label">NEW FAVOURITE</span><img src="https://images.unsplash.com/photo-1497250681960-ef046c08a56e?auto=format&amp;fit=crop&amp;w=700&amp;q=85" alt="Lush green indoor plant leaves" loading="lazy"></div>
+                        <div class="plant-info"><div><h3>Peace Lily</h3><p>A little calm, delivered</p></div><strong>₹699</strong></div>
+                        <button class="add-button" type="button" data-plant="Peace Lily">Add to bag <span aria-hidden="true">+</span></button>
+                    </article>
+                    <article class="plant-card" data-name="money plant pothos">
+                        <div class="plant-photo photo-four"><img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&amp;fit=crop&amp;w=700&amp;q=85" alt="Lush green money plant leaves" loading="lazy"></div>
+                        <div class="plant-info"><div><h3>Golden Pothos</h3><p>Happy anywhere it hangs</p></div><strong>₹449</strong></div>
+                        <button class="add-button" type="button" data-plant="Golden Pothos">Add to bag <span aria-hidden="true">+</span></button>
+                    </article>
+                </div>
+                <p class="no-results" id="no-results" hidden>No plants match that search. Try another name.</p>
+                <a class="text-link mobile-link" href="#collection">Shop all plants <span aria-hidden="true">→</span></a>
+            </div>
+        </section>
+
+        <section class="story section-pad" id="about">
+            <div class="story-image"><img src="https://images.unsplash.com/photo-1485955900006-10f4d324d411?auto=format&amp;fit=crop&amp;w=1100&amp;q=85" alt="Potted plants catching the sunlight" loading="lazy"><span class="image-stamp">GROWN WITH<br>A LITTLE LOVE</span></div>
+            <div class="story-copy">
+                <p class="eyebrow">A slower, greener kind of living</p>
+                <h2>Good things<br>grow <em>together.</em></h2>
+                <p>We believe a plant can change the feeling of a room — and the rhythm of a day. That’s why we pick happy, healthy plants and help you make them feel at home.</p>
+                <a class="button button-outline" href="#contact">A little more about us <span aria-hidden="true">↗</span></a>
+                <div class="story-stat"><strong>2,000+</strong><span>homes growing<br>with Greenden</span><span class="stat-divider"></span><strong>40+</strong><span>ways to bring<br>home a little green</span></div>
+            </div>
+        </section>
+
+        <section class="promise section-pad">
+            <div class="container">
+                <div class="promise-heading"><p class="eyebrow">The Greenden promise</p><h2>Plant care, <em>made easy.</em></h2></div>
+                <div class="promise-grid">
+                    <article><span class="promise-icon" aria-hidden="true">✳</span><h3>Happy, healthy plants</h3><p>Every plant is checked by our team before it makes its way to you.</p></article>
+                    <article><span class="promise-icon" aria-hidden="true">⌁</span><h3>Kind to the planet</h3><p>Thoughtful packaging that protects your plant, without the extra waste.</p></article>
+                    <article><span class="promise-icon" aria-hidden="true">♡</span><h3>Here when you need us</h3><p>Plant parent questions? We’re always happy to help you figure it out.</p></article>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact section-pad" id="contact">
+            <div class="container contact-inner">
+                <div><p class="eyebrow">Say hello</p><h2>Let’s help you<br><em>grow.</em></h2><p>Questions about a plant or just want to say hi? Drop us a note.</p></div>
+                <form id="contact-form">
+                    <label for="name">Your name</label>
+                    <input type="text" id="name" name="name" placeholder="e.g. Alex Green" required>
+                    <label for="email">Email address</label>
+                    <input type="email" id="email" name="email" placeholder="you@example.com" required>
+                    <label for="message">What’s on your mind?</label>
+                    <textarea id="message" name="message" placeholder="Tell us a little..." rows="3" required></textarea>
+                    <button class="button button-dark" type="submit">Send a little note <span aria-hidden="true">↗</span></button>
+                    <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-main">
+            <a class="brand footer-brand" href="#home"><span class="brand-mark" aria-hidden="true">✳</span> greenden</a>
+            <p>A little more green, a lot more good.</p>
+            <a href="#home" class="back-top">Back to the top ↑</a>
+        </div>
+        <div class="container footer-bottom"><span>© 2026 Greenden. Made to grow with you.</span><span>GOOD PLANTS. GOOD DAYS.</span></div>
+    </footer>
+</body>
+</html>
